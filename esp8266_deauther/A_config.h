@@ -376,10 +376,19 @@
  #define LED_MY92_MODEL MY92XX_MODEL_MY9291
 
 #elif defined(DEFAULT_ESP8266) || defined(NODEMCU) || defined(WEMOS_D1_MINI) || defined(DSTIKE_USB_DEAUTHER) || defined(DSTIKE_NODEMCU_07) || defined(DSTIKE_DEAUTHER_V1) || defined(DSTIKE_DEAUTHER_V2) || defined(DSTIKE_DEAUTHER_V3)
+// ===== DISPLAY ===== //
+  #define USE_DISPLAY true
+  #define SSD1306_I2C
+  #define I2C_ADDR 0x3C
+  #define I2C_SDA 12
+  #define I2C_SCL 14
+// #define FLIP_DIPLAY true
+
 // ===== LED ===== //
 // #define LED_DIGITAL
 // #define LED_PIN_R 16 // NodeMCU on-board LED
 // #define LED_PIN_B 2  // ESP-12 LED
+
 
 #endif /* if defined(DEFAULT_ESP8266) || defined(NODEMCU) || defined(WEMOS_D1_MINI) || defined(DSTIKE_USB_DEAUTHER) || defined(DSTIKE_NODEMCU_07) || defined(DSTIKE_DEAUTHER) || defined(DSTIKE_DEAUTHER_V1) || defined(DSTIKE_DEAUTHER_V2) || defined(DSTIKE_DEAUTHER_V3) */
 // ============================== //
